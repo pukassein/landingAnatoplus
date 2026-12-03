@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { BarChart3, CheckCircle2, Clock, Trophy } from "lucide-react";
+import { BarChart3, CheckCircle2, Clock, MessageCircle, Trophy } from "lucide-react";
 import { useState } from "react";
 import { FaqAndFooter } from "./components/FaqAndFooter";
 import { Header } from "./components/Header";
@@ -11,7 +11,7 @@ import { CpiResultsSection } from "./components/CpiResultsSection";
 import { PlatformShowcase } from "./components/PlatformShowcase";
 import { PricingPlansSection } from "./components/PricingPlansSection";
 import { WhatsappModal } from "./components/WhatsappModal";
-import { APP_REGISTER_URL } from "./config/links";
+import { APP_REGISTER_URL, CONTACT_WHATSAPP_URL } from "./config/links";
 
 export default function App() {
   const [whatsappModalOpen, setWhatsappModalOpen] = useState(false);
@@ -185,6 +185,17 @@ export default function App() {
         isOpen={whatsappModalOpen}
         onClose={() => setWhatsappModalOpen(false)}
       />
+
+      <a
+        href={CONTACT_WHATSAPP_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Consultar por WhatsApp"
+        className="fixed bottom-4 right-4 z-40 inline-flex min-h-14 min-w-14 items-center justify-center gap-2 rounded-full bg-[#25D366] px-4 text-sm font-bold text-slate-950 shadow-[0_12px_30px_-8px_rgba(15,23,42,0.55)] ring-1 ring-black/10 transition-[transform,background-color,box-shadow] hover:-translate-y-0.5 hover:bg-[#20C45A] hover:shadow-[0_16px_34px_-8px_rgba(15,23,42,0.6)] sm:bottom-6 sm:right-6 sm:px-5"
+      >
+        <MessageCircle className="h-6 w-6 shrink-0" aria-hidden="true" />
+        <span className="hidden sm:inline">WhatsApp</span>
+      </a>
     </div>
   );
 }
