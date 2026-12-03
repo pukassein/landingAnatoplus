@@ -1,0 +1,6 @@
+{
+  "name": "AnatoPlus — Preparación en Anatomía para Medicina",
+  "description": "Plataforma educativa paraguaya para estudiar Anatomía con banco de preguntas, práctica por temas, simulados cronometrados, materiales de repaso y seguimiento del desempeño.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
